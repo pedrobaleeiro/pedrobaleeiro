@@ -1,16 +1,125 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**pedrobaleeiro/pedrobaleeiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,45:0F172A,100:2563EB&text=Pedro%20Baleeiro&fontColor=FFFFFF&fontSize=46&fontAlignY=38&desc=Desenvolvedor%20%7C%20ADS%20%7C%20Automa%C3%A7%C3%A3o%20%26%20IA&descAlignY=58&descSize=18&animation=fadeIn" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&pause=1000&color=60A5FA&center=true&vCenter=true&width=760&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o;Python+%7C+JavaScript+%7C+React+%7C+Flutter;Automa%C3%A7%C3%A3o+com+n8n+e+Intelig%C3%AAncia+Artificial;Transformando+ideias+em+projetos+reais" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br><br>
+
+![Status](https://img.shields.io/badge/STATUS-EM%20EVOLU%C3%87%C3%83O-2563EB?style=for-the-badge&logo=github&logoColor=white)
+![ADS](https://img.shields.io/badge/ADS-ESTUDANTE-111827?style=for-the-badge&logo=bookstack&logoColor=60A5FA)
+![Open to Learn](https://img.shields.io/badge/FOCO-AUTOMA%C3%87%C3%83O%20%26%20IA-7C3AED?style=for-the-badge&logo=probot&logoColor=white)
+
+</div>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou **Pedro Baleeiro**, estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, com foco em desenvolvimento de software, aplicações web, automação e Inteligência Artificial.
+
+- 🎓 Estudando **Análise e Desenvolvimento de Sistemas**
+- 🐍 Desenvolvendo projetos com **Python**
+- 🌐 Evoluindo em **HTML, CSS e JavaScript**
+- ⚛️ Estudando **React** para interfaces modernas
+- 📱 Explorando desenvolvimento mobile com **Flutter**
+- ⚙️ Criando fluxos e automações com **n8n**
+- 🤖 Estudando aplicações de **Inteligência Artificial e APIs**
+- ☁️ Utilizando **Google Colab** em estudos e experimentos
+- 🧰 Trabalhando com **VS Code, Git e GitHub**
+- 🚀 Construindo projetos reais para fortalecer meu portfólio
+
+---
+
+## 🧠 Stack & Ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,html,css,javascript,react,flutter,git,github,vscode&perline=9" />
+
+<br><br>
+
+![n8n](https://img.shields.io/badge/n8n-Automa%C3%A7%C3%A3o-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-Python-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![AI](https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-IA-7C3AED?style=for-the-badge&logo=openai&logoColor=white)
+![APIs](https://img.shields.io/badge/APIs-Integra%C3%A7%C3%B5es-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Projetos em destaque
+
+### 🏠 Leadlar — Plataforma para Corretores
+Aplicação voltada para corretores e clientes, com foco em anúncios de imóveis, CRM, geração de leads, compartilhamento e automações.
+
+`React` `Flutter` `Python` `n8n` `APIs` `IA`
+
+### 🛒 Sistema de Caixa
+Projeto para cadastro de produtos, cálculo de compras e gerenciamento de vendas, desenvolvido como prática de programação e desenvolvimento web.
+
+`Python` `HTML` `CSS` `JavaScript`
+
+### 🏋️ Evolua+
+Aplicação para acompanhamento de evolução física, com recursos planejados de ranking, grupos, feed, competições e histórico.
+
+`Flutter` `Python` `Banco de Dados`
+
+### 🤖 Automação com IA
+Projetos de automação de atendimento, integração entre serviços, APIs e agentes inteligentes.
+
+`Python` `n8n` `APIs` `Inteligência Artificial`
+
+---
+
+## 📚 Atualmente estudando
+
+<div align="center">
+
+| Desenvolvimento | Automação & IA | Ferramentas |
+|:---:|:---:|:---:|
+| Python | n8n | Git |
+| JavaScript | Inteligência Artificial | GitHub |
+| React | APIs | VS Code |
+| Flutter | Google Colab | Versionamento |
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=pedrobaleeiro&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrobaleeiro&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
+
+<br><br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=pedrobaleeiro&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 Objetivo
+
+> Evoluir como desenvolvedor, criar soluções úteis com tecnologia e construir projetos cada vez mais completos utilizando **software, automação e Inteligência Artificial**.
+
+---
+
+<div align="center">
+
+### 💬 Vamos construir algo interessante?
+
+![Profile Views](https://komarev.com/ghpvc/?username=pedrobaleeiro&label=VISITAS%20AO%20PERFIL&color=2563EB&style=for-the-badge)
+
+<br>
+
+<sub>⚡ Código • Automação • Inteligência Artificial • Evolução constante</sub>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,55:0F172A,100:050816" />
+
+</div>
