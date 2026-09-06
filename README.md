@@ -22,7 +22,7 @@ Sou **Pedro Baleeiro**, estudante de **Análise e Desenvolvimento de Sistemas (A
 - 🐍 Desenvolvendo projetos com **Python**
 - 🌐 Evoluindo em **HTML, CSS e JavaScript**
 - ⚛️ Estudando **React** para interfaces modernas
-- 📱 Explorando desenvolvimento mobile com **Flutter**
+- 📱 Explorando desenvolvimento mobile com **REACT**
 - ⚙️ Criando fluxos e automações com **n8n**
 - 🤖 Estudando aplicações de **Inteligência Artificial e APIs**
 - ☁️ Utilizando **Google Colab** em estudos e experimentos
@@ -62,6 +62,24 @@ Projeto para cadastro de produtos, cálculo de compras e gerenciamento de vendas
 
 ### 🏋️ Evolua+
 Aplicação para acompanhamento de evolução física, com recursos planejados de ranking, grupos, feed, competições e histórico.
+### 🐄 Gado 360 — Gestão Pecuária Inteligente
+Aplicativo em desenvolvimento voltado para gestão pecuária, criado para facilitar o controle de animais, lotes e desempenho do rebanho.
+
+O projeto utiliza banco de dados com Supabase para armazenamento e gerenciamento das informações, com foco em uma solução moderna, escalável e de fácil utilização no campo.
+
+Principais recursos em desenvolvimento:
+- Cadastro e identificação individual de animais
+- Gestão de lotes e rebanhos
+- Controle de peso e ganho de peso
+- Histórico de vacinação e manejo
+- Controle nutricional
+- Relatórios e indicadores da propriedade
+- Integração planejada com RFID e balanças
+- Interface e prototipação desenvolvidas com Figma
+
+`React Native` `TypeScript` `Supabase` `Figma` `Banco de Dados` `APIs`
+
+---
 
 `Flutter` `Python` `Banco de Dados`
 
@@ -71,17 +89,18 @@ Projetos de automação de atendimento, integração entre serviços, APIs e age
 `Python` `n8n` `APIs` `Inteligência Artificial`
 
 ---
-
 ## 📚 Atualmente estudando
 
 <div align="center">
 
-| Desenvolvimento | Automação & IA | Ferramentas |
+| Desenvolvimento | Automação & IA | Design & Ferramentas |
 |:---:|:---:|:---:|
-| Python | n8n | Git |
-| JavaScript | Inteligência Artificial | GitHub |
-| React | APIs | VS Code |
-| Flutter | Google Colab | Versionamento |
+| Python | n8n | Figma |
+| JavaScript | Inteligência Artificial | VS Code |
+| React Native | APIs | GitHub |
+| TypeScript | Agentes de IA | Git |
+| Flutter | Automações | Supabase |
+| Banco de Dados | Integrações | Google Colab |
 
 </div>
 
