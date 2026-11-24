@@ -50,6 +50,19 @@ Sou **Pedro Baleeiro**, estudante de **Análise e Desenvolvimento de Sistemas (A
 
 ## 🚀 Projetos em destaque
 
+### 🍔 Lanchonete Oliveira
+Projeto em desenvolvimento para pedidos online, com foco em cardápio digital, escolha de produtos e organização dos pedidos da lanchonete.
+
+Integrações planejadas incluem pagamentos por Pix e cartão e automações de atendimento pelo WhatsApp.
+
+### 🏘️ Imobiliária Vitra Social
+Projeto de aplicação web para o segmento imobiliário, em desenvolvimento, com foco na apresentação de imóveis e na organização do atendimento aos interessados.
+
+### 💈 BarberPro
+Projeto em desenvolvimento para agendamento e gestão de barbearias, com proposta de agendas por profissional, cadastro de serviços e clientes e painel de acompanhamento para o proprietário.
+
+O planejamento inclui perfis de acesso para proprietário, barbeiros e clientes, além de automações de confirmação e lembretes de atendimento.
+
 ### 🏠 Leadlar — Plataforma para Corretores
 Aplicação voltada para corretores e clientes, com foco em anúncios de imóveis, CRM, geração de leads, compartilhamento e automações.
 
@@ -63,6 +76,9 @@ Projeto para cadastro de produtos, cálculo de compras e gerenciamento de vendas
 ### 🏋️ Evolua+
 Aplicação para acompanhamento de evolução física, com recursos planejados de ranking, grupos, feed, competições e histórico.
 ### 🐄 Gado 360 — Gestão Pecuária Inteligente
+
+[Ver repositório do Gado360](https://github.com/pedrobaleeiro/gado360-mobile)
+
 Aplicativo em desenvolvimento voltado para gestão pecuária, criado para facilitar o controle de animais, lotes e desempenho do rebanho.
 
 O projeto utiliza banco de dados com Supabase para armazenamento e gerenciamento das informações, com foco em uma solução moderna, escalável e de fácil utilização no campo.
