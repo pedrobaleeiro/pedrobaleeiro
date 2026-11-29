@@ -50,6 +50,13 @@ Sou **Pedro Baleeiro**, estudante de **Análise e Desenvolvimento de Sistemas (A
 
 ## 🚀 Projetos em destaque
 
+| Repositório público | Resumo |
+| --- | --- |
+| [Gado360 Mobile](https://github.com/pedrobaleeiro/gado360-mobile) | Aplicativo móvel para gestão de rebanhos. |
+| [Leadlar](https://github.com/pedrobaleeiro/leadlar) | Plataforma imobiliária voltada a corretores e clientes. |
+| [Sistema de Caixa](https://github.com/pedrobaleeiro/Projeto-A3-Sistema-Caixa) | Projeto acadêmico para cadastro de produtos e gerenciamento de vendas. |
+| [Pilote Bem](https://github.com/pedrobaleeiro/pilote-bem) | Consulte o código e a documentação do projeto. |
+
 ### 🍔 Lanchonete Oliveira
 Projeto em desenvolvimento para pedidos online, com foco em cardápio digital, escolha de produtos e organização dos pedidos da lanchonete.
 
