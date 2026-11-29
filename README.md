@@ -23,7 +23,7 @@ Sou **Pedro Baleeiro**, estudante de **Análise e Desenvolvimento de Sistemas (A
 - 🌐 Evoluindo em **HTML, CSS e JavaScript**
 - ⚛️ Estudando **React** para interfaces modernas
 - 📱 Explorando desenvolvimento mobile com **REACT**
-- ⚙️ Criando fluxos e automações com **n8n**
+- ⚙️ Criando fluxos, integrações e automações com **n8n** e **Make**
 - 🤖 Estudando aplicações de **Inteligência Artificial e APIs**
 - ☁️ Utilizando **Google Colab** em estudos e experimentos
 - 🧰 Trabalhando com **VS Code, Git e GitHub**
@@ -40,6 +40,7 @@ Sou **Pedro Baleeiro**, estudante de **Análise e Desenvolvimento de Sistemas (A
 <br><br>
 
 ![n8n](https://img.shields.io/badge/n8n-Automa%C3%A7%C3%A3o-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-Automa%C3%A7%C3%A3o-6D00CC?style=for-the-badge&logo=make&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-Python-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![AI](https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-IA-7C3AED?style=for-the-badge&logo=openai&logoColor=white)
 ![APIs](https://img.shields.io/badge/APIs-Integra%C3%A7%C3%B5es-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -123,7 +124,7 @@ Projetos de automação de atendimento, integração entre serviços, APIs e age
 
 | Desenvolvimento | Automação & IA | Design & Ferramentas |
 |:---:|:---:|:---:|
-| Python | n8n | Figma |
+| Python | n8n e Make | Figma |
 | JavaScript | Inteligência Artificial | VS Code |
 | React Native | APIs | GitHub |
 | TypeScript | Agentes de IA | Git |
