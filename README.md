@@ -55,6 +55,7 @@ Sou **Pedro Baleeiro**, estudante de **Análise e Desenvolvimento de Sistemas (A
 | [Mega Ótica](https://github.com/pedrobaleeiro/mega-otica) | Site institucional com vitrine, lojas e orçamento pelo WhatsApp. |
 | [PB-TECH Imóveis](https://github.com/pedrobaleeiro/pb-tech-imoveis) | CRM imobiliário com catálogo público, contratos e agenda. |
 | [Lanchonete Oliveira](https://github.com/pedrobaleeiro/lanchonete-oliveira) | Cardápio digital com demonstração de pedidos. |
+| [Vitra Social](https://github.com/pedrobaleeiro/vitra-social) | Protótipo de calendário editorial e aprovação de conteúdo para equipes. |
 | [Gado360 Web](https://github.com/pedrobaleeiro/gado360-web) | Protótipo web responsivo para gestão de rebanho. |
 | [Gado360 Mobile](https://github.com/pedrobaleeiro/gado360-mobile) | Aplicativo móvel para gestão de rebanhos. |
 | [Leadlar](https://github.com/pedrobaleeiro/leadlar) | Plataforma imobiliária voltada a corretores e clientes. |
@@ -67,7 +68,7 @@ Projeto em desenvolvimento para pedidos online, com foco em cardápio digital, e
 Integrações planejadas incluem pagamentos por Pix e cartão e automações de atendimento pelo WhatsApp.
 
 ### 🏘️ PB-TECH Imóveis
-Projeto de aplicação web para o segmento imobiliário, em desenvolvimento, com foco na apresentação de imóveis e na organização do atendimento aos interessados.
+CRM imobiliário com catálogo público, funil comercial, contratos e agenda para organizar o atendimento.
 
 ### 💈 BarberPro
 Projeto em desenvolvimento para agendamento e gestão de barbearias, com proposta de agendas por profissional, cadastro de serviços e clientes e painel de acompanhamento para o proprietário.
