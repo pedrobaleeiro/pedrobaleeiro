@@ -60,8 +60,19 @@ Sou **Pedro Baleeiro**, estudante de **Análise e Desenvolvimento de Sistemas (A
 | [Gado360 Web](https://github.com/pedrobaleeiro/gado360-web) | Protótipo web responsivo para gestão de rebanho. |
 | [Gado360 Mobile](https://github.com/pedrobaleeiro/gado360-mobile) | Aplicativo móvel para gestão de rebanhos. |
 | [Leadlar](https://github.com/pedrobaleeiro/leadlar) | Plataforma imobiliária voltada a corretores e clientes. |
-| [Sistema de Caixa](https://github.com/pedrobaleeiro/Projeto-A3-Sistema-Caixa) | Projeto acadêmico para cadastro de produtos e gerenciamento de vendas. |
-| [Pilote Bem](https://github.com/pedrobaleeiro/pilote-bem) | Consulte o código e a documentação do projeto. |
+| [Sistema de Caixa](https://github.com/pedrobaleeiro/Projeto-A3-Sistema-Caixa) | Aplicação em Python e Flask para buscar produtos por código e registrar vendas em JSON. |
+| [Pilote Bem](https://github.com/pedrobaleeiro/pilote-bem) | Agenda de autoescola em React com validação de horários, veículos e carga horária. |
+
+### Amostras de código com testes
+
+Cada repositório abaixo traz um módulo isolado de um projeto. Para experimentar, abra a pasta e rode `node --test demo.test.mjs` com Node.js 24.
+
+| Projeto | O que testar |
+| --- | --- |
+| [BarberPro](https://github.com/pedrobaleeiro/barberpro-agenda) | Cálculo de horários livres em TypeScript |
+| [Prevent Clinic](https://github.com/pedrobaleeiro/prevent-clinic-web) | Contato por unidade e seções dinâmicas em JavaScript |
+| [Gestão de locações](https://github.com/pedrobaleeiro/gestao-locacoes) | Controle de vigência e pagamentos em JavaScript |
+| [PB Barber](https://github.com/pedrobaleeiro/pb-barber) | Formatação de valores e horários em TypeScript |
 
 ### 🍔 Lanchonete Oliveira
 Projeto em desenvolvimento para pedidos online, com foco em cardápio digital, escolha de produtos e organização dos pedidos da lanchonete.
